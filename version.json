@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.0",
   "date": "2026-11-29",
-  "notes": "首个公开版本",
+  "notes": "测试版：法线生成/绘制/转换，支持 NDO 复刻效果",
   "url": "https://github.com/nstzwx/znormal-update/releases"
-}  
+}
